@@ -1,1 +1,1 @@
-[Home](Home.md)
+[Home](https://github.com/it-bgk/cdc-plattform/wiki)
